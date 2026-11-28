@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resonance Loops — Procedural Audiovisual Physics</title>
+  <style>
+    :root {
+      --bg: #07080f;
+      --card: #111422;
+      --border: #232942;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #00f5d4;
+      --purple: #9b5de5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 25%, #161b33 0%, var(--bg) 70%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: rgba(17, 20, 34, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6), 0 0 40px rgba(0, 245, 212, 0.08);
+    }
+    .rings {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      border: 3px solid var(--cyan);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 22px rgba(0, 245, 212, 0.35);
+      animation: spin 10s linear infinite;
+    }
+    .rings::before {
+      content: "";
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 3px solid var(--purple);
+      box-shadow: 0 0 14px rgba(155, 93, 229, 0.45);
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .handle {
+      color: var(--cyan);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    p {
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 15px;
+      margin: 0 0 24px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .links a {
+      text-decoration: none;
+      color: var(--text);
+      background: #1a1f35;
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    .links a:hover {
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+    .legal {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .legal a {
+      color: var(--muted);
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .legal a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="rings" aria-hidden="true"></div>
+    <h1>Resonance Loops</h1>
+    <div class="handle">@resonanceloops</div>
+    <p>
+      Daily procedural audiovisual physics simulations—where every bounce plays the next note
+      and rotating geometry shapes the melody.
+    </p>
+    <div class="links">
+      <a href="https://www.youtube.com/@resonanceloops" target="_blank" rel="noopener">YouTube Shorts</a>
+      <a href="https://www.instagram.com/resonanceloops" target="_blank" rel="noopener">Instagram Reels</a>
+      <a href="https://www.tiktok.com/@resonanceloops" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/resonanceloops" target="_blank" rel="noopener">Facebook Reels</a>
+    </div>
+    <footer class="legal">
+      <a href="privacy.html">Privacy Policy</a>
+      &bull;
+      <a href="terms.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
